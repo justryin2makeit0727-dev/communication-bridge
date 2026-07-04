@@ -1,0 +1,6 @@
+{
+  "name": "Communication Bridge",
+  "description": "A user-friendly AAC communication bridge for young children and adults, with AI voice cards and gamified learning. If you cannot afford a plan, reach out to the owner for an additional 1-month free trial extension.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

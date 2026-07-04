@@ -1,0 +1,85 @@
+import { PictureCard } from '../types';
+
+export const DEFAULT_CARDS: PictureCard[] = [
+  // --- DAILY NEEDS (emerald) ---
+  { id: 'daily-1', title: 'Water', speechText: 'I want water please', emoji: '💧', category: 'daily', color: 'emerald' },
+  { id: 'daily-2', title: 'Bathroom', speechText: 'I need to use the bathroom', emoji: '🚽', category: 'daily', color: 'emerald' },
+  { id: 'daily-3', title: 'Sleep / Rest', speechText: 'I am tired and want to rest', emoji: '🛌', category: 'daily', color: 'emerald' },
+  { id: 'daily-4', title: 'Hungry', speechText: 'I am hungry and want to eat', emoji: '🍽️', category: 'daily', color: 'emerald' },
+  { id: 'daily-5', title: 'Thirsty', speechText: 'I am thirsty for a drink', emoji: '🥤', category: 'daily', color: 'emerald' },
+  { id: 'daily-6', title: 'Help Me', speechText: 'Please help me with this', emoji: '🤝', category: 'daily', color: 'emerald' },
+  { id: 'daily-7', title: 'Hot', speechText: 'I feel too hot', emoji: '🔥', category: 'daily', color: 'emerald' },
+  { id: 'daily-8', title: 'Cold', speechText: 'I feel too cold, need a blanket', emoji: '❄️', category: 'daily', color: 'emerald' },
+  { id: 'daily-9', title: 'Wash Hands', speechText: 'I need to wash my hands', emoji: '🧼', category: 'daily', color: 'emerald' },
+  { id: 'daily-10', title: 'Shower / Bath', speechText: 'Time for a shower or bath', emoji: '🚿', category: 'daily', color: 'emerald' },
+  { id: 'daily-11', title: 'Change Clothes', speechText: 'I want to change my clothes', emoji: '👕', category: 'daily', color: 'emerald' },
+  { id: 'daily-12', title: 'Brushing Teeth', speechText: 'Time to brush my teeth', emoji: '🪥', category: 'daily', color: 'emerald' },
+  { id: 'daily-13', title: 'More', speechText: 'I would like more please', emoji: '➕', category: 'daily', color: 'emerald' },
+  { id: 'daily-14', title: 'Finished / All Done', speechText: 'I am all done and finished', emoji: '🏁', category: 'daily', color: 'emerald' },
+
+  // --- EMOTIONS (rose) ---
+  { id: 'emot-1', title: 'Happy', speechText: 'I am feeling very happy today!', emoji: '😊', category: 'emotions', color: 'rose' },
+  { id: 'emot-2', title: 'Sad', speechText: 'I am feeling sad right now', emoji: '😢', category: 'emotions', color: 'rose' },
+  { id: 'emot-3', title: 'Excited', speechText: 'I am so excited and happy!', emoji: '🤩', category: 'emotions', color: 'rose' },
+  { id: 'emot-4', title: 'Angry / Mad', speechText: 'I am feeling upset and mad', emoji: '😡', category: 'emotions', color: 'rose' },
+  { id: 'emot-5', title: 'Scared / Anxious', speechText: 'I feel scared or anxious right now', emoji: '😨', category: 'emotions', color: 'rose' },
+  { id: 'emot-6', title: 'Tired / Sleepy', speechText: 'I am feeling sleepy and exhausted', emoji: '🥱', category: 'emotions', color: 'rose' },
+  { id: 'emot-7', title: 'Calm / Peaceful', speechText: 'I feel calm and relaxed', emoji: '😌', category: 'emotions', color: 'rose' },
+  { id: 'emot-8', title: 'Frustrated', speechText: 'I am getting frustrated with this', emoji: '😤', category: 'emotions', color: 'rose' },
+  { id: 'emot-9', title: 'Loved', speechText: 'I feel loved and cared for', emoji: '🥰', category: 'emotions', color: 'rose' },
+  { id: 'emot-10', title: 'Confused', speechText: 'I am confused, please explain', emoji: '😕', category: 'emotions', color: 'rose' },
+  { id: 'emot-11', title: 'Bored', speechText: 'I am bored and want something to do', emoji: '😑', category: 'emotions', color: 'rose' },
+  { id: 'emot-12', title: 'Proud', speechText: 'I am really proud of what I did!', emoji: '🌟', category: 'emotions', color: 'rose' },
+
+  // --- ACTIVITIES (violet) ---
+  { id: 'act-1', title: 'Play Games', speechText: 'I want to play a game', emoji: '🎮', category: 'activities', color: 'violet' },
+  { id: 'act-2', title: 'Listen to Music', speechText: 'I want to listen to music', emoji: '🎧', category: 'activities', color: 'violet' },
+  { id: 'act-3', title: 'Watch TV / Movie', speechText: 'Let us watch a movie or TV show', emoji: '📺', category: 'activities', color: 'violet' },
+  { id: 'act-4', title: 'Read Book', speechText: 'I want to read a storybook', emoji: '📖', category: 'activities', color: 'violet' },
+  { id: 'act-5', title: 'Draw / Color', speechText: 'I want to draw and color pictures', emoji: '🎨', category: 'activities', color: 'violet' },
+  { id: 'act-6', title: 'Go Outside', speechText: 'I want to go outside for fresh air', emoji: '🌳', category: 'activities', color: 'violet' },
+  { id: 'act-7', title: 'Go for a Walk', speechText: 'Let us go for a walk outside', emoji: '🚶', category: 'activities', color: 'violet' },
+  { id: 'act-8', title: 'Car Ride', speechText: 'I want to go for a car ride', emoji: '🚗', category: 'activities', color: 'violet' },
+  { id: 'act-9', title: 'School / Work', speechText: 'Time for school or learning work', emoji: '🏫', category: 'activities', color: 'violet' },
+  { id: 'act-10', title: 'Use Computer / Tablet', speechText: 'I want to use the tablet or computer', emoji: '💻', category: 'activities', color: 'violet' },
+  { id: 'act-11', title: 'Play with Friends', speechText: 'I want to hang out and play with friends', emoji: '🤹', category: 'activities', color: 'violet' },
+  { id: 'act-12', title: 'Play with Pets', speechText: 'I want to spend time with the dog or cat', emoji: '🐶', category: 'activities', color: 'violet' },
+
+  // --- FOOD & DRINK (amber) ---
+  { id: 'food-1', title: 'Apple / Fruit', speechText: 'I want an apple or fruit to eat', emoji: '🍎', category: 'food', color: 'amber' },
+  { id: 'food-2', title: 'Bread / Sandwich', speechText: 'I would like a sandwich or bread', emoji: '🥪', category: 'food', color: 'amber' },
+  { id: 'food-3', title: 'Milk', speechText: 'Can I have some milk please?', emoji: '🥛', category: 'food', color: 'amber' },
+  { id: 'food-4', title: 'Juice', speechText: 'I would like some fruit juice', emoji: '🧃', category: 'food', color: 'amber' },
+  { id: 'food-5', title: 'Pizza', speechText: 'I want to eat pizza', emoji: '🍕', category: 'food', color: 'amber' },
+  { id: 'food-6', title: 'Soup / Warm Meal', speechText: 'I would like a warm bowl of soup', emoji: '🍲', category: 'food', color: 'amber' },
+  { id: 'food-7', title: 'Chicken / Meat', speechText: 'I would like some chicken or meat', emoji: '🍗', category: 'food', color: 'amber' },
+  { id: 'food-8', title: 'Snack / Chips', speechText: 'Can I have a crunchy snack?', emoji: '🥨', category: 'food', color: 'amber' },
+  { id: 'food-9', title: 'Vegetables', speechText: 'I want some healthy vegetables', emoji: '🥕', category: 'food', color: 'amber' },
+  { id: 'food-10', title: 'Cookie / Treat', speechText: 'Can I have a sweet treat or cookie?', emoji: '🍪', category: 'food', color: 'amber' },
+  { id: 'food-11', title: 'Ice Cream', speechText: 'I would love some ice cream!', emoji: '🍦', category: 'food', color: 'amber' },
+  { id: 'food-12', title: 'Breakfast', speechText: 'Time for breakfast meal', emoji: '🥞', category: 'food', color: 'amber' },
+
+  // --- SOCIAL & WORDS (indigo) ---
+  { id: 'soc-1', title: 'Hello / Hi', speechText: 'Hello, it is nice to see you!', emoji: '👋', category: 'social', color: 'indigo' },
+  { id: 'soc-2', title: 'Goodbye', speechText: 'Goodbye, see you later!', emoji: '🙋', category: 'social', color: 'indigo' },
+  { id: 'soc-3', title: 'Yes / Agree', speechText: 'Yes, I agree with that', emoji: '✅', category: 'social', color: 'indigo' },
+  { id: 'soc-4', title: 'No / Disagree', speechText: 'No thank you, I do not want that', emoji: '❌', category: 'social', color: 'indigo' },
+  { id: 'soc-5', title: 'Please', speechText: 'Yes please', emoji: '🙏', category: 'social', color: 'indigo' },
+  { id: 'soc-6', title: 'Thank You', speechText: 'Thank you very much!', emoji: '💖', category: 'social', color: 'indigo' },
+  { id: 'soc-7', title: 'I / Me', speechText: 'I am talking about myself', emoji: '👆', category: 'social', color: 'indigo' },
+  { id: 'soc-8', title: 'You / Friend', speechText: 'I am talking to you', emoji: '👉', category: 'social', color: 'indigo' },
+  { id: 'soc-9', title: 'I Want', speechText: 'I want', emoji: '🤲', category: 'social', color: 'indigo' },
+  { id: 'soc-10', title: 'I Do Not Like', speechText: 'I do not like this', emoji: '👎', category: 'social', color: 'indigo' },
+  { id: 'soc-11', title: 'What?', speechText: 'What is that?', emoji: '❓', category: 'social', color: 'indigo' },
+  { id: 'soc-12', title: 'Where?', speechText: 'Where are we going?', emoji: '🧭', category: 'social', color: 'indigo' },
+
+  // --- EMERGENCY & HELP (pink) ---
+  { id: 'emg-1', title: 'I Need Help NOW', speechText: 'Emergency! I need help right now!', emoji: '🚨', category: 'emergency', color: 'pink' },
+  { id: 'emg-2', title: 'In Pain / Hurt', speechText: 'I am in pain and something hurts badly', emoji: '🩹', category: 'emergency', color: 'pink' },
+  { id: 'emg-3', title: 'Need Medicine', speechText: 'I need to take my medicine now', emoji: '💊', category: 'emergency', color: 'pink' },
+  { id: 'emg-4', title: 'Too Noisy / Loud', speechText: 'It is too loud and noisy here, need quiet', emoji: '🙉', category: 'emergency', color: 'pink' },
+  { id: 'emg-5', title: 'Need Quiet Break', speechText: 'I am overwhelmed and need a quiet sensory break', emoji: '🤫', category: 'emergency', color: 'pink' },
+  { id: 'emg-6', title: 'Call Family / Mom / Dad', speechText: 'Please call my family or parent right away', emoji: '📞', category: 'emergency', color: 'pink' },
+  { id: 'emg-7', title: 'Need Doctor', speechText: 'I feel very sick, please see a doctor', emoji: '🏥', category: 'emergency', color: 'pink' },
+  { id: 'emg-8', title: 'Need Breathing Space', speechText: 'Please give me some personal space to breathe', emoji: '🧘', category: 'emergency', color: 'pink' }
+];
